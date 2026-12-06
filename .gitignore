@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Secrets
+.env
+
+# Raw data — never commit real bill or occupancy exports
+*.csv
+!docs/sample*.csv
